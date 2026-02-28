@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Scribbler</title>
+
+<link rel="stylesheet" href="styles/index.css">
+<link rel="stylesheet" href="styles/common.css">
+
+<link href="https://fonts.googleapis.com/css?family=Montez&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css?family=Ubuntu+Mono&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo-section">
+
+<h1 class="logo">ScriBBler</h1>
+
+<p class="tagline">Explore, Imagine, Create</p>
+
+</div>
+
+<div class="auth-buttons">
+
+<button class="blue-btn" onclick="openSignIn()">Sign In</button>
+
+<button class="blue-btn" onclick="openSignUp()">Sign Up</button>
+
+</div>
+
+</header>
+
+
+<div class="main-buttons">
+
+<button class="yellow-btn" onclick="goPosts()">All Posts</button>
+
+<button class="yellow-btn" onclick="openCreatePost()">Create Post</button>
+
+</div>
+
+
+<!-- SIGN UP MODAL -->
+
+<div id="signupModal" class="modal">
+
+<div class="modal-content">
+
+<span class="close" onclick="closeSignUp()">&times;</span>
+
+<h2>Get Started</h2>
+
+<form>
+
+<input required placeholder="Enter your name">
+
+<input required placeholder="Enter your username">
+
+<input type="password" required placeholder="Enter your password">
+
+<input type="password" required placeholder="Re-enter your password">
+
+<button class="green-btn">Sign Up</button>
+
+</form>
+
+</div>
+
+</div>
+
+
+<!-- SIGN IN MODAL -->
+
+<div id="signinModal" class="modal">
+
+<div class="modal-content">
+
+<span class="close" onclick="closeSignIn()">&times;</span>
+
+<h2>Welcome Back!</h2>
+
+<form>
+
+<input required placeholder="Enter your username">
+
+<input type="password" required placeholder="Enter your password">
+
+<button class="green-btn">Sign In</button>
+
+</form>
+
+<p>Not a member?
+<a href="#" onclick="switchToSignUp()">Sign Up</a>
+</p>
+
+</div>
+
+</div>
+
+
+<!-- CREATE POST MODAL -->
+
+<div id="createPostModal" class="modal">
+
+<div class="modal-content">
+
+<span class="close" onclick="closeCreatePost()">&times;</span>
+
+<h2>Pen Your Post</h2>
+
+<input placeholder="Enter title of your post">
+
+<textarea placeholder="Enter the contents of your post"></textarea>
+
+<button class="green-btn">Create</button>
+
+</div>
+
+</div>
+
+<script src="scripts/index.js"></script>
+
+</body>
+</html>

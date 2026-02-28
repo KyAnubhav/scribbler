@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<link rel="stylesheet" href="../styles/post.css">
+<link rel="stylesheet" href="../styles/common.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+</head>
+
+<body>
+
+<header>
+
+<h1 class="logo">ScriBBler</h1>
+
+</header>
+
+<h1 id="postTitle">My First Blog</h1>
+
+<div class="author-section">
+
+<span>Author: Srishti</span>
+
+<button id="editBtn" onclick="editPost()">Edit <i class="fa fa-edit"></i></button>
+
+</div>
+
+<p id="postText">
+This is a sample blog post content.
+</p>
+
+<button id="likeBtn" onclick="likePost()">
+<i class="fa fa-thumbs-up"></i> Like
+</button>
+
+<p id="likeText">Be the first one to like this!</p>
+
+<input id="commentInput" placeholder="Leave a comment...">
+
+<button onclick="addComment()" style="background:red;color:white">Comment</button>
+
+<div id="commentsBox"></div>
+
+<script src="../scripts/post.js"></script>
+
+</body>
+</html>

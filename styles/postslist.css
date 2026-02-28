@@ -1,0 +1,32 @@
+body{
+background:#ffeedd;
+}
+
+.posts-container{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:20px;
+padding:40px;
+}
+
+.post-card{
+background:white;
+padding:20px;
+position:relative;
+}
+
+.post-card:hover{
+box-shadow:0 5px 20px rgba(0,0,0,0.3);
+}
+
+.trash{
+position:absolute;
+right:10px;
+top:10px;
+cursor:pointer;
+}
+
+.more{
+cursor:pointer;
+float:right;
+}

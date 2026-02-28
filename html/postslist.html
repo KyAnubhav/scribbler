@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<link rel="stylesheet" href="../styles/postslist.css">
+<link rel="stylesheet" href="../styles/common.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+</head>
+
+<body>
+
+<header>
+
+<h1 class="logo">ScriBBler</h1>
+
+</header>
+
+<div class="posts-container" id="posts">
+
+</div>
+
+<div id="deleteModal" class="modal">
+
+<div class="modal-content">
+
+<h3>Are you sure you want to delete this post?</h3>
+
+<button onclick="confirmDelete()" class="green-btn">Yes</button>
+
+<button onclick="closeDelete()" style="background:red;color:white">No</button>
+
+</div>
+
+</div>
+
+<script src="../scripts/postslist.js"></script>
+
+</body>
+</html>
